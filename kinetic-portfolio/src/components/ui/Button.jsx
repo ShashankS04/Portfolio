@@ -2,7 +2,7 @@ export function PrimaryButton({ children, href = "#", className = "" }) {
   return (
     <a
       href={href}
-      className={`bg-gradient-main text-on-primary-fixed px-10 py-5 rounded-full font-bold text-lg hover:scale-105 transition-all shadow-xl shadow-primary/20 inline-block ${className}`}
+      className={`bg-gradient-main text-on-primary-fixed px-7 py-3 md:px-10 md:py-5 rounded-full font-bold text-base md:text-lg hover:scale-105 transition-all shadow-xl shadow-primary/20 inline-block ${className}`}
     >
       {children}
     </a>
@@ -13,7 +13,7 @@ export function SecondaryButton({ children, href = "#", className = "" }) {
   return (
     <a
       href={href}
-      className={`px-10 py-5 rounded-full font-bold text-lg bg-surface-container-highest/40 backdrop-blur-md border border-outline-variant/20 hover:bg-surface-container-highest/60 transition-all hover:scale-105 inline-block ${className}`}
+      className={`px-7 py-3 md:px-10 md:py-5 rounded-full font-bold text-base md:text-lg bg-surface-container-highest/40 backdrop-blur-md border border-outline-variant/20 hover:bg-surface-container-highest/60 transition-all hover:scale-105 inline-block ${className}`}
     >
       {children}
     </a>

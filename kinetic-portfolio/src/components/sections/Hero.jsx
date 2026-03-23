@@ -16,7 +16,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center pt-32 pb-24 px-6 overflow-hidden">
+    <section className="relative min-h-screen flex flex-col items-center justify-center pt-32 pb-36 md:pb-24 px-6 overflow-hidden">
       {/* Background Blobs */}
       <div className="absolute top-1/4 -left-20 w-96 h-96 bg-primary/20 rounded-full blur-[120px] mix-blend-screen animate-pulse" />
       <div className="absolute bottom-1/4 -right-20 w-[500px] h-[500px] bg-secondary/15 rounded-full blur-[150px] mix-blend-screen animate-pulse delay-700" />
@@ -47,7 +47,7 @@ export default function Hero() {
         </h1>
 
         <p
-          className={`text-base text-on-surface-variant max-w-2xl mx-auto mb-12 leading-relaxed transition-all duration-[1200ms] ease-out delay-400 ${
+          className={`text-sm md:text-base text-on-surface-variant max-w-2xl mx-auto mb-8 md:mb-12 leading-relaxed transition-all duration-[1200ms] ease-out delay-400 ${
             visible
               ? "opacity-100 translate-y-0"
               : "opacity-0 translate-y-8"
@@ -59,7 +59,7 @@ export default function Hero() {
         </p>
 
         <div
-          className={`flex flex-col sm:flex-row items-center justify-center gap-6 mb-12 transition-all duration-[1200ms] ease-out delay-500 ${
+          className={`flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-6 mb-8 md:mb-12 transition-all duration-[1200ms] ease-out delay-500 ${
             visible
               ? "opacity-100 translate-y-0"
               : "opacity-0 translate-y-8"
